@@ -1,0 +1,77 @@
+[
+  {
+    "id": "sample_01_kickoff",
+    "title": "NovaLaunch Kickoff",
+    "referenceDate": "2026-12-23",
+    "transcript": "Venkat: Morning team. Let's check launch blockers.\nRishi: The client wants CSV exports before the beta.\nSumit: Billing pagination lags badly over a thousand rows. That's a blocker.\nVenkat: Sumit, please optimize the billing pagination ASAP and wrap it by Friday.\nSumit: On it. I'll profile the slow query tonight and share benchmark numbers tomorrow morning.\nVenkat: Great. I'll confirm the CSV column format with the client by EOD today.\nRishi: Once you share the columns, I will build the export endpoint before Monday.\nVenkat: Let's officially target January 15 for the closed beta.\nRishi: Agreed.\nSumit: Agreed. Also let's reject SSO for v1 since it adds two weeks.\nVenkat: Fair call, no SSO for v1. We'll defer pricing tiers until finance sends the margin sheet.\nRishi: Maybe we could add dark mode later.\nVenkat: Keep dark mode as a proposal for now. Whenever someone has time, we should clean up old staging test accounts.",
+    "gold": {
+      "decisions": [
+        { "decision": "Target January 15 for the closed beta", "status": "confirmed" },
+        { "decision": "Reject SSO for v1", "status": "rejected" },
+        { "decision": "Defer pricing tiers until finance sends the margin sheet", "status": "deferred" },
+        { "decision": "Add dark mode later", "status": "proposed" }
+      ],
+      "actionItems": [
+        { "task": "Optimize billing pagination", "owner": "Sumit", "deadline": "by Friday", "due_date": "2026-12-25" },
+        { "task": "Profile the slow query", "owner": "Sumit", "deadline": "tonight", "due_date": "2026-12-23" },
+        { "task": "Share benchmark numbers", "owner": "Sumit", "deadline": "tomorrow morning", "due_date": "2026-12-24" },
+        { "task": "Confirm CSV column format with the client", "owner": "Venkat", "deadline": "by EOD today", "due_date": "2026-12-23" },
+        { "task": "Build the CSV export endpoint", "owner": "Rishi", "deadline": "before Monday", "due_date": "2026-12-28" },
+        { "task": "Clean up old staging test accounts", "owner": null, "deadline": null, "due_date": null }
+      ],
+      "unresolvedPoints": [
+        { "point": "Pricing tiers waiting on finance margin sheet" }
+      ]
+    }
+  },
+  {
+    "id": "sample_02_missing_fields",
+    "title": "Sparse Product Sync",
+    "referenceDate": "2026-12-23",
+    "transcript": "Speaker 0: We should probably improve the onboarding flow soon.\nSpeaker 1: Yeah, several users dropped off at step two.\nSpeaker 0: Someone needs to audit the mobile layout too.\nSpeaker 1: Let's keep the current color theme for now.\nSpeaker 0: Agreed, keep the current color theme.\nSpeaker 1: Also we still don't know which analytics vendor legal will approve.\nSpeaker 0: True, let's revisit that later.",
+    "gold": {
+      "decisions": [
+        { "decision": "Keep the current color theme", "status": "confirmed" }
+      ],
+      "actionItems": [
+        { "task": "Improve the onboarding flow", "owner": null, "deadline": null, "due_date": null },
+        { "task": "Audit the mobile layout", "owner": null, "deadline": null, "due_date": null }
+      ],
+      "unresolvedPoints": [
+        { "point": "Which analytics vendor legal will approve" }
+      ]
+    }
+  },
+  {
+    "id": "sample_03_single_voice_trap",
+    "title": "Single Narrator Roleplay",
+    "referenceDate": "2026-12-23",
+    "transcript": "Speaker 0: Give me your contact number. We have a WhatsApp group of our school friends and I'll add you there.\nSpeaker 0: That's a nice idea, I'll give it to you.\nSpeaker 0: So this was the conversation between two friends.",
+    "gold": {
+      "decisions": [],
+      "actionItems": [
+        { "task": "Give contact number to add to the WhatsApp group", "owner": null, "deadline": null, "due_date": null },
+        { "task": "Add contact to the WhatsApp group", "owner": null, "deadline": null, "due_date": null }
+      ],
+      "unresolvedPoints": []
+    }
+  },
+  {
+    "id": "sample_04_deadline_cues",
+    "title": "Release Readiness Check",
+    "referenceDate": "2026-12-23",
+    "transcript": "Ananya: Peter, please send the signed vendor quote before Dec 30.\nPeter: I will send the signed vendor quote by Dec 30.\nAnanya: Great. Maya, can you run the end-to-end SSO login test?\nMaya: Sure, I'll run it and share the report by 2027-01-12.\nAnanya: We officially approved moving the pilot launch to January 29.\nPeter: Agreed. One open risk is whether staging has enough capacity for load testing.",
+    "gold": {
+      "decisions": [
+        { "decision": "Move pilot launch to January 29", "status": "confirmed" }
+      ],
+      "actionItems": [
+        { "task": "Send the signed vendor quote", "owner": "Peter", "deadline": "by Dec 30", "due_date": "2026-12-30" },
+        { "task": "Run end-to-end SSO login test and share report", "owner": "Maya", "deadline": "by 2027-01-12", "due_date": "2027-01-12" }
+      ],
+      "unresolvedPoints": [
+        { "point": "Whether staging has enough capacity for load testing" }
+      ]
+    }
+  }
+]

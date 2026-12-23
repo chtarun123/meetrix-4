@@ -1,0 +1,194 @@
+{
+  "evaluatedAt": "2026-12-23T00:47:10.647Z",
+  "model": "gemini-3.5-flash-lite",
+  "sampleCount": 4,
+  "decisions": {
+    "tp": 6,
+    "fp": 7,
+    "fn": 0,
+    "precision": 0.462,
+    "recall": 1,
+    "f1": 0.632
+  },
+  "decisionStatusAccuracy": 1,
+  "actionItems": {
+    "tp": 9,
+    "fp": 2,
+    "fn": 3,
+    "precision": 0.818,
+    "recall": 0.75,
+    "f1": 0.783
+  },
+  "unresolvedPoints": {
+    "tp": 1,
+    "fp": 5,
+    "fn": 2,
+    "precision": 0.167,
+    "recall": 0.333,
+    "f1": 0.222
+  },
+  "ownerAccuracy": 1,
+  "ownerNoHallucinationRate": 1,
+  "deadlineAccuracy": 0.778,
+  "deadlineNoHallucinationRate": 0.8,
+  "evidenceCitationRate": 1,
+  "perSample": [
+    {
+      "id": "sample_01_kickoff",
+      "title": "NovaLaunch Kickoff",
+      "decisions": {
+        "tp": 4,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.8,
+        "recall": 1,
+        "f1": 0.889
+      },
+      "actionItems": {
+        "tp": 5,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.833,
+        "recall": 0.833,
+        "f1": 0.833
+      },
+      "unresolved": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0
+      },
+      "missedTasks": [
+        "Share benchmark numbers"
+      ],
+      "extraTasks": [
+        "Defer pricing tiers until finance sends the margin sheet"
+      ],
+      "missedDecisions": [],
+      "ownerMismatches": [],
+      "deadlineMismatches": [
+        {
+          "task": "Profile the slow query",
+          "gold": "tonight",
+          "pred": "tomorrow morning",
+          "goldDue": "2026-12-23",
+          "predDue": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "id": "sample_02_missing_fields",
+      "title": "Sparse Product Sync",
+      "decisions": {
+        "tp": 1,
+        "fp": 3,
+        "fn": 0,
+        "precision": 0.25,
+        "recall": 1,
+        "f1": 0.4
+      },
+      "actionItems": {
+        "tp": 2,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.667,
+        "recall": 1,
+        "f1": 0.8
+      },
+      "unresolved": {
+        "tp": 1,
+        "fp": 2,
+        "fn": 0,
+        "precision": 0.333,
+        "recall": 1,
+        "f1": 0.5
+      },
+      "missedTasks": [],
+      "extraTasks": [
+        "Revisit analytics vendor approval from legal later"
+      ],
+      "missedDecisions": [],
+      "ownerMismatches": [],
+      "deadlineMismatches": [
+        {
+          "task": "Improve the onboarding flow",
+          "gold": null,
+          "pred": "soon",
+          "goldDue": null,
+          "predDue": null
+        }
+      ]
+    },
+    {
+      "id": "sample_03_single_voice_trap",
+      "title": "Single Narrator Roleplay",
+      "decisions": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0,
+        "recall": 1,
+        "f1": 0
+      },
+      "actionItems": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "unresolved": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 0,
+        "precision": 0,
+        "recall": 1,
+        "f1": 0
+      },
+      "missedTasks": [],
+      "extraTasks": [],
+      "missedDecisions": [],
+      "ownerMismatches": [],
+      "deadlineMismatches": []
+    },
+    {
+      "id": "sample_04_deadline_cues",
+      "title": "Release Readiness Check",
+      "decisions": {
+        "tp": 1,
+        "fp": 2,
+        "fn": 0,
+        "precision": 0.333,
+        "recall": 1,
+        "f1": 0.5
+      },
+      "actionItems": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "precision": 1,
+        "recall": 0,
+        "f1": 0
+      },
+      "unresolved": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1,
+        "recall": 0,
+        "f1": 0
+      },
+      "missedTasks": [
+        "Send the signed vendor quote",
+        "Run end-to-end SSO login test and share report"
+      ],
+      "extraTasks": [],
+      "missedDecisions": [],
+      "ownerMismatches": [],
+      "deadlineMismatches": []
+    }
+  ]
+}
